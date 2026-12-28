@@ -1,9 +1,10 @@
 shamefullyHoist: true
 strictPeerDependencies: false
 overrides:
-  tar: ^7.5.22
+  tar: ^8.1.12
+  ws: ^8.23.4
   fast-uri: ^4.2.3
-  minimatch: ^11.0.8
+  minimatch: ^11.0.20
   'minimatch@^3': ^3.1.5
   'minimatch@^5': ^5.1.9
   'brace-expansion@^1': ^1.1.22
@@ -16,7 +17,7 @@ overrides:
   serialize-javascript: ^7.1.4
   'picomatch@^2': ^2.3.2
   flatted: ^3.4.4
-  glob: ^14.0.4
+  glob: ^14.0.9
   'rollup@^2': ^2.80.0
   defu: ^6.1.7
   drizzle-orm: ^0.45.4
@@ -38,4 +39,5 @@ minimumReleaseAgeExclude:
   - vite@8.3.8
   - miniflare@5.20261110.1-beta
   - wrangler@4.160.1
-  - minimatch@11.0.8
+  - minimatch@11.0.20
+  - tar@8.1.12
